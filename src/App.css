@@ -1,0 +1,277 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.controls {
+  background: rgba(0 0 0 /0.4);
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.control-group {
+  padding: 20px;
+  border-radius: 10px;
+  min-width: 100px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+select {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+input[type="number"] {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+}
+
+.string-controls {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.string-controls h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.string-root-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: center;
+}
+
+.string-root-control {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100px;
+}
+
+.string-root-control label {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.string-root-control select {
+  width: 100%;
+  padding: 2px;
+  border-radius: 3px;
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  font-size: 0.9rem;
+}
+
+.guitar-neck {
+  background-image: url("/rosewood.png"); 
+  background-repeat: repeat;
+  border-radius: 0;
+  padding: 0px;
+  margin: 0 auto 30px ;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.strings {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.string {
+  height: 20%;
+  display: flex;
+  position: relative;
+}
+
+.string:last-child {
+  border-bottom: none;
+}
+
+.fretboard {
+  display: flex;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.fret {
+  flex: 1;
+  position: relative;
+  border-right: 2px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height:30px;
+}
+
+.fret:first-child{
+  border-color: black;
+  border-width: 8px;
+}
+
+.fret:last-child {
+  border-right: none;
+}
+
+.fret:before{
+  content: " ";
+  position: absolute;
+  left:0;
+  right:0;
+  top: 50%;
+  bottom:0;
+  background: #828282; 
+  width: 150%;
+  height: 2px;
+}
+
+.fret-number {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  font-size: 0.7rem;
+  opacity: 0.7;
+}
+
+.note {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFD700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.note:hover {
+  transform: scale(1.1);
+}
+
+.note.root {
+  background: #FF6347;
+}
+
+.note.highlight {
+  background: #4169E1;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.legend-color.root {
+  background: #FF6347;
+}
+
+.legend-color.highlight {
+  background: #4169E1;
+}
+
+.legend-color.note {
+  background: #FFD700;
+}
+
+.instructions {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 30px;
+}
+
+.instructions h2 {
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.instructions ul {
+  padding-left: 20px;
+}
+
+.instructions li {
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .control-group {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .string-root-container {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+}
+
